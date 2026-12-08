@@ -67,11 +67,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const typingElement = document.getElementById('typingText');
     if (typingElement) {
         const roles = [
-            'Digital Development & Growth Agency',
-            'WordPress & WooCommerce Experts',
-            'Shopify & Custom E-Commerce Builders',
-            'Full-Stack Web Development Team',
-            'AI Chatbot & Automation Solutions'
+            'AI Video Ads & Meta Growth Studio',
+            'AI Video Generation & Brand Ads',
+            'Reels & Retention Video Editing',
+            'Advantage+ Meta Ads & Hook Testing',
+            'WhatsApp AI Bots & Brand Handling'
         ];
         let roleIndex = 0;
         let charIndex = 0;
@@ -356,7 +356,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const subject = document.getElementById('subject')?.value || '';
             const message = document.getElementById('message')?.value || '';
 
-            const gmailUrl = `https://mail.google.com/mail/?view=cm&to=nishantagrawalqwe@gmail.com&su=${encodeURIComponent(subject || 'Project Inquiry from ' + name)}&body=${encodeURIComponent('Hi Nishant,\n\n' + message + '\n\nFrom: ' + name + ' (' + email + ')')}`;
+            const gmailUrl = `https://mail.google.com/mail/?view=cm&to=infiniteclub14@gmail.com&su=${encodeURIComponent(subject || '15s Spec Ad / Growth Inquiry from ' + name)}&body=${encodeURIComponent('Hi Nishant & Infinite Club Studio,\n\n' + message + '\n\nFrom: ' + name + ' (' + email + ')')}`;
             window.open(gmailUrl, '_blank');
 
             alert('Thank you for reaching out! Your message draft has been prepared. I will get back to you soon.');
